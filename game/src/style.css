@@ -1,0 +1,26 @@
+/* Emberwing — full-viewport canvas stage, no assets, no network. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #10131f; overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #f4ead8;
+}
+#stage {
+  position: fixed; inset: 0;
+  display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 10%, #232a44 0%, #10131f 70%);
+}
+#sky {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+  cursor: crosshair;
+  touch-action: none;
+}
+#overlay { position: absolute; inset: 0; pointer-events: none; }
+#status {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
