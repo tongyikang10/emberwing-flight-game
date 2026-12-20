@@ -1,3 +1,6 @@
+// Emberwing flight entry: three volcanic courses, ring threading, supply
+// crates, crosswind gusts, stall warning and a centred slow landing check.
+// This entrypoint only packages the static game and its dossier for judging.
 // Emberwing — an original chase-view flight game for make.fun's
 // best-flight-game-20261219-1200. The game is the static site under game/
 // (index.html plus ES modules and one stylesheet, no build step, no network
